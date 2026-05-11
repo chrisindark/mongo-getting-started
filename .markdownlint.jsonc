@@ -1,0 +1,28 @@
+{
+  // https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+  "default": true,
+
+  // README files commonly use the same H1 as the repo name; allow it.
+  "MD041": false,
+
+  // We use code blocks heavily; don't force language tags everywhere
+  // (allow plain ```text blocks for example output).
+  "MD040": false,
+
+  // Allow longer lines because mongosh / mongod commands can be long.
+  "MD013": {
+    "line_length": 120,
+    "code_blocks": false,
+    "tables": false
+  },
+
+  // Allow inline HTML in case we ever embed a <details> block.
+  "MD033": {
+    "allowed_elements": ["details", "summary"]
+  },
+
+  // Don't force a specific style for emphasis markers — Prettier handles
+  // consistency.
+  "MD049": false,
+  "MD050": false
+}
