@@ -1,0 +1,16 @@
+{
+  "name": "mongo-getting-started",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal cheat sheet and playground for getting started with MongoDB on macOS, including a local sharded cluster walkthrough.",
+  "scripts": {
+    "format": "prettier --write \"**/*.{js,md,json,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{js,md,json,yml,yaml}\"",
+    "lint:md": "markdownlint-cli2 \"**/*.md\" \"#node_modules\"",
+    "lint": "npm run format:check && npm run lint:md"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.13.0",
+    "prettier": "^3.3.3"
+  }
+}
